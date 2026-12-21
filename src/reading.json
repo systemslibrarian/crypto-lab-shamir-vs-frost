@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Shamir secret sharing",
+    "citation": "Adi Shamir. How to share a secret. Communications of the ACM 22(11), 1979, pp. 612-613.",
+    "doi": "10.1145/359168.359176",
+    "catalogId": "CL3920",
+    "checkedUtc": "2026-12-21",
+    "note": "Original polynomial-sharing construction behind the Shamir exhibit."
+  },
+  {
+    "label": "FROST signing protocol",
+    "citation": "D. Connolly, C. Komlo, I. Goldberg, C. A. Wood. The Flexible Round-Optimized Schnorr Threshold (FROST) Protocol for Two-Round Schnorr Signatures. RFC 9591, RFC Editor, 2024.",
+    "doi": "10.17487/RFC9591",
+    "catalogId": "CL18622",
+    "checkedUtc": "2026-12-21",
+    "note": "Reference for the signing messages; compare with the lab’s documented simplifications."
+  },
+  {
+    "label": "Aggregated Ed25519 signature",
+    "citation": "S. Josefsson, I. Liusvaara. Edwards-Curve Digital Signature Algorithm (EdDSA). RFC 8032, RFC Editor, 2017.",
+    "doi": "10.17487/RFC8032",
+    "catalogId": "CL18623",
+    "checkedUtc": "2026-12-21",
+    "note": "Defines the Ed25519 signature format and verification used by the signing demonstration."
+  }
+]

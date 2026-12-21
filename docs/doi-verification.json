@@ -1,0 +1,62 @@
+{
+  "checkedUtc": "2026-12-21T02:06:28.662837+00:00",
+  "scope": "Bibliographic DOI, edition and attribution checks for existing secret-sharing and threshold-signing references. No attack work, new scientific reading credit or hardness assessment; full rollout states remain unchanged.",
+  "records": [
+    {
+      "catalogId": "CL3920",
+      "catalogRowAtCheck": 4178,
+      "doi": "10.1145/359168.359176",
+      "title": "How to share a secret",
+      "authors": [
+        "Adi Shamir"
+      ],
+      "year": 1979,
+      "publisher": "Association for Computing Machinery (ACM)",
+      "venue": "Communications of the ACM",
+      "volume": "22",
+      "issue": "11",
+      "crossrefPages": "612-613",
+      "officialSource": "https://dl.acm.org/doi/10.1145/359168.359176",
+      "crossrefSource": "https://api.crossref.org/works/10.1145/359168.359176",
+      "repositorySource": "https://dspace.mit.edu/entities/publication/91c51bfc-5678-409c-80c5-44ce8fcdbadf",
+      "editionNote": "The DOI identifies the November 1979 CACM article, pages 612\u2013613. The MIT repository provides a separate May 1979 technical memo, MIT-LCS-TM-134, used only to corroborate title and author; no publisher-PDF equivalence inferred.",
+      "publisherLandingStatus": "Unavailable through the browsing tool; publisher-deposited Crossref metadata verified."
+    },
+    {
+      "catalogId": "CL18622",
+      "catalogRowAtCheck": 43655,
+      "doi": "10.17487/RFC9591",
+      "crossrefDoi": "10.17487/rfc9591",
+      "title": "The Flexible Round-Optimized Schnorr Threshold (FROST) Protocol for Two-Round Schnorr Signatures",
+      "authors": [
+        "D. Connolly",
+        "C. Komlo",
+        "I. Goldberg",
+        "C. A. Wood"
+      ],
+      "editors": [],
+      "year": 2024,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc9591",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC9591"
+    },
+    {
+      "catalogId": "CL18623",
+      "catalogRowAtCheck": 43656,
+      "doi": "10.17487/RFC8032",
+      "crossrefDoi": "10.17487/rfc8032",
+      "title": "Edwards-Curve Digital Signature Algorithm (EdDSA)",
+      "authors": [
+        "S. Josefsson",
+        "I. Liusvaara"
+      ],
+      "editors": [],
+      "year": 2017,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc8032",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC8032"
+    }
+  ]
+}

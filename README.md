@@ -90,6 +90,27 @@ npm run test:a11y
 
 No environment variables required. Everything runs in the browser with no backend.
 
+## Further reading
+
+The reading section is visible outside `<main>`, before the footer. Its HTML and
+this list are generated from `src/reading.json`; the build checks both copies.
+DOI metadata, publication editions, page numbers and catalog identities were
+checked on **21 December 2026 UTC**.
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **Shamir secret sharing.** Adi Shamir. How to share a secret. Communications of the ACM 22(11), 1979, pp. 612-613. [doi:10.1145/359168.359176](https://doi.org/10.1145/359168.359176). Original polynomial-sharing construction behind the Shamir exhibit.
+- **FROST signing protocol.** D. Connolly, C. Komlo, I. Goldberg, C. A. Wood. The Flexible Round-Optimized Schnorr Threshold (FROST) Protocol for Two-Round Schnorr Signatures. RFC 9591, RFC Editor, 2024. [doi:10.17487/RFC9591](https://doi.org/10.17487/RFC9591). Reference for the signing messages; compare with the lab’s documented simplifications.
+- **Aggregated Ed25519 signature.** S. Josefsson, I. Liusvaara. Edwards-Curve Digital Signature Algorithm (EdDSA). RFC 8032, RFC Editor, 2017. [doi:10.17487/RFC8032](https://doi.org/10.17487/RFC8032). Defines the Ed25519 signature format and verification used by the signing demonstration.
+
+<!-- END GENERATED FURTHER READING -->
+
+The Shamir DOI cites the November 1979 journal article. MIT's May 1979 technical
+memo is a separate edition, not assumed to be the journal PDF. The
+[verification record](docs/doi-verification.json) preserves that distinction and
+the publisher metadata. This citation update does not complete the full
+literature/Accuracy rollout pass.
+
 ## Part of the Crypto-Lab Suite
 
 One of the live browser demos at [crypto-lab.systemslibrarian.dev](https://crypto-lab.systemslibrarian.dev/) — spanning Atbash (600 BCE) through NIST FIPS 203/204/205 (2024).
