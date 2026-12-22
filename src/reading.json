@@ -22,5 +22,13 @@
     "catalogId": "CL18623",
     "checkedUtc": "2026-12-21",
     "note": "Defines the Ed25519 signature format and verification used by the signing demonstration."
+  },
+  {
+    "label": "The original FROST construction",
+    "citation": "Chelsea Komlo, Ian Goldberg. FROST: Flexible Round-Optimized Schnorr Threshold Signatures. Selected Areas in Cryptography — SAC 2020, LNCS 12804, pp. 34–65, 2021.",
+    "doi": "10.1007/978-3-030-81652-0_2",
+    "catalogId": "CL264",
+    "checkedUtc": "2026-12-22",
+    "note": "Komlo and Goldberg’s original construction explains threshold Schnorr signing and its round structure. This is the published SAC 2020 edition of the work cataloged as ePrint 2020/852. Use RFC 9591 for the standardized two-round protocol and this lab’s documented deviations."
   }
 ]

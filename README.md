@@ -102,6 +102,7 @@ checked on **21 December 2026 UTC**.
 - **Shamir secret sharing.** Adi Shamir. How to share a secret. Communications of the ACM 22(11), 1979, pp. 612-613. [doi:10.1145/359168.359176](https://doi.org/10.1145/359168.359176). Original polynomial-sharing construction behind the Shamir exhibit.
 - **FROST signing protocol.** D. Connolly, C. Komlo, I. Goldberg, C. A. Wood. The Flexible Round-Optimized Schnorr Threshold (FROST) Protocol for Two-Round Schnorr Signatures. RFC 9591, RFC Editor, 2024. [doi:10.17487/RFC9591](https://doi.org/10.17487/RFC9591). Reference for the signing messages; compare with the lab’s documented simplifications.
 - **Aggregated Ed25519 signature.** S. Josefsson, I. Liusvaara. Edwards-Curve Digital Signature Algorithm (EdDSA). RFC 8032, RFC Editor, 2017. [doi:10.17487/RFC8032](https://doi.org/10.17487/RFC8032). Defines the Ed25519 signature format and verification used by the signing demonstration.
+- **The original FROST construction.** Chelsea Komlo, Ian Goldberg. FROST: Flexible Round-Optimized Schnorr Threshold Signatures. Selected Areas in Cryptography — SAC 2020, LNCS 12804, pp. 34–65, 2021. [doi:10.1007/978-3-030-81652-0_2](https://doi.org/10.1007/978-3-030-81652-0_2). Komlo and Goldberg’s original construction explains threshold Schnorr signing and its round structure. This is the published SAC 2020 edition of the work cataloged as ePrint 2020/852. Use RFC 9591 for the standardized two-round protocol and this lab’s documented deviations.
 
 <!-- END GENERATED FURTHER READING -->
 

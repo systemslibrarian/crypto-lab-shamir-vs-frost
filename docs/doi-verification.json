@@ -1,5 +1,5 @@
 {
-  "checkedUtc": "2026-12-21T02:06:28.662837+00:00",
+  "checkedUtc": "2026-12-22T01:18:56.183918+00:00",
   "scope": "Bibliographic DOI, edition and attribution checks for existing secret-sharing and threshold-signing references. No attack work, new scientific reading credit or hardness assessment; full rollout states remain unchanged.",
   "records": [
     {
@@ -19,7 +19,7 @@
       "officialSource": "https://dl.acm.org/doi/10.1145/359168.359176",
       "crossrefSource": "https://api.crossref.org/works/10.1145/359168.359176",
       "repositorySource": "https://dspace.mit.edu/entities/publication/91c51bfc-5678-409c-80c5-44ce8fcdbadf",
-      "editionNote": "The DOI identifies the November 1979 CACM article, pages 612\u2013613. The MIT repository provides a separate May 1979 technical memo, MIT-LCS-TM-134, used only to corroborate title and author; no publisher-PDF equivalence inferred.",
+      "editionNote": "The DOI identifies the November 1979 CACM article, pages 612–613. The MIT repository provides a separate May 1979 technical memo, MIT-LCS-TM-134, used only to corroborate title and author; no publisher-PDF equivalence inferred.",
       "publisherLandingStatus": "Unavailable through the browsing tool; publisher-deposited Crossref metadata verified."
     },
     {
@@ -57,6 +57,65 @@
       "crossrefPages": null,
       "officialSource": "https://www.rfc-editor.org/info/rfc8032",
       "crossrefSource": "https://api.crossref.org/works/10.17487/RFC8032"
+    },
+    {
+      "doi": "10.1007/978-3-030-81652-0_2",
+      "crossrefDoi": "10.1007/978-3-030-81652-0_2",
+      "title": "FROST: Flexible Round-Optimized Schnorr Threshold Signatures",
+      "authors": [
+        "Chelsea Komlo",
+        "Ian Goldberg"
+      ],
+      "editors": [],
+      "year": 2021,
+      "publisher": "Springer International Publishing",
+      "citation": "Chelsea Komlo, Ian Goldberg. FROST: Flexible Round-Optimized Schnorr Threshold Signatures. Selected Areas in Cryptography — SAC 2020, LNCS 12804, pp. 34–65, 2021.",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-3-030-81652-0_2",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-030-81652-0_2",
+      "catalogId": "CL264",
+      "checkedUtc": "2026-12-22T01:18:56.183867+00:00",
+      "editionNote": "The catalog stores ePrint 2020/852 without a DOI. The DOI identifies the 2021 Springer publication of the same titled Komlo–Goldberg work at SAC 2020; preprint and proceedings byte equivalence is not asserted.",
+      "catalogRowAtCheck": 372,
+      "catalogIdentityStatus": "Current catalog title and authors matched to the publisher SAC 2020 edition; the catalog records the 2020 ePrint without a DOI, not this published DOI."
     }
-  ]
+  ],
+  "catalogSelection": {
+    "checkedUtc": "2026-12-22T01:18:56.183915+00:00",
+    "method": "Direct fit to the existing construction and secure implementation, preferring original publications and normative standards; venue and catalog review status considered. Bibliographic selection does not confer scientific review credit.",
+    "records": [
+      {
+        "doi": "10.1145/359168.359176",
+        "catalogId": "CL3920",
+        "catalogRowAtCheck": 4178,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22.",
+        "selectionReason": "Original reconstruction-based sharing construction on the comparison side."
+      },
+      {
+        "doi": "10.17487/RFC9591",
+        "catalogId": "CL18622",
+        "catalogRowAtCheck": 43655,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22.",
+        "selectionReason": "Normative two-round FROST protocol on the signing side."
+      },
+      {
+        "doi": "10.17487/RFC8032",
+        "catalogId": "CL18623",
+        "catalogRowAtCheck": 43656,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22.",
+        "selectionReason": "Normative Ed25519 format and verification specification for signature interoperability."
+      },
+      {
+        "doi": "10.1007/978-3-030-81652-0_2",
+        "catalogId": "CL264",
+        "catalogRowAtCheck": 372,
+        "catalogReviewStatusAtCheck": "Read",
+        "identityStatus": "Current catalog title and authors matched to the publisher SAC 2020 edition; the catalog records the 2020 ePrint without a DOI, not this published DOI.",
+        "selectionReason": "Original FROST research construction, using its publisher edition."
+      }
+    ]
+  },
+  "enrichmentScope": "Minimum-four additional reading selection from current Master Catalog works, preferring defining constructions and normative implementation standards. Bibliography-only changes; no new scientific review or rollout acceptance credit."
 }
