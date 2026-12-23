@@ -95,14 +95,21 @@ No environment variables required. Everything runs in the browser with no backen
 The reading section is visible outside `<main>`, before the footer. Its HTML and
 this list are generated from `src/reading.json`; the build checks both copies.
 DOI metadata, publication editions, page numbers and catalog identities were
-checked on **21 December 2026 UTC**.
+checked on **21 December 2026 UTC**; the research and attack papers added after
+them were checked against OpenAlex on **23 December 2026 UTC**.
 
 <!-- BEGIN GENERATED FURTHER READING -->
 
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
 - **Shamir secret sharing.** Adi Shamir. How to share a secret. Communications of the ACM 22(11), 1979, pp. 612-613. [doi:10.1145/359168.359176](https://doi.org/10.1145/359168.359176). Original polynomial-sharing construction behind the Shamir exhibit.
+- **The original FROST construction.** Chelsea Komlo, Ian Goldberg. FROST: Flexible Round-Optimized Schnorr Threshold Signatures. Selected Areas in Cryptography — SAC 2020, LNCS 12804, pp. 34–65, 2021. [doi:10.1007/978-3-030-81652-0_2](https://doi.org/10.1007/978-3-030-81652-0_2). Komlo and Goldberg’s original construction explains threshold Schnorr signing and its round structure. This is the published SAC 2020 edition of the work cataloged as ePrint 2020/852. Use RFC 9591 for the standardized two-round protocol and this lab’s documented deviations.
 - **FROST signing protocol.** D. Connolly, C. Komlo, I. Goldberg, C. A. Wood. The Flexible Round-Optimized Schnorr Threshold (FROST) Protocol for Two-Round Schnorr Signatures. RFC 9591, RFC Editor, 2024. [doi:10.17487/RFC9591](https://doi.org/10.17487/RFC9591). Reference for the signing messages; compare with the lab’s documented simplifications.
 - **Aggregated Ed25519 signature.** S. Josefsson, I. Liusvaara. Edwards-Curve Digital Signature Algorithm (EdDSA). RFC 8032, RFC Editor, 2017. [doi:10.17487/RFC8032](https://doi.org/10.17487/RFC8032). Defines the Ed25519 signature format and verification used by the signing demonstration.
-- **The original FROST construction.** Chelsea Komlo, Ian Goldberg. FROST: Flexible Round-Optimized Schnorr Threshold Signatures. Selected Areas in Cryptography — SAC 2020, LNCS 12804, pp. 34–65, 2021. [doi:10.1007/978-3-030-81652-0_2](https://doi.org/10.1007/978-3-030-81652-0_2). Komlo and Goldberg’s original construction explains threshold Schnorr signing and its round structure. This is the published SAC 2020 edition of the work cataloged as ePrint 2020/852. Use RFC 9591 for the standardized two-round protocol and this lab’s documented deviations.
+- **Attack on two-round Schnorr multi-signatures.** Manu Drijvers, Kasra EdalatNejad, Bryan Ford, Eike Kiltz, Julian Loss, Gregory Neven, Igors Stepanovs. On the Security of Two-Round Multi-Signatures. 2019 IEEE Symposium on Security and Privacy (SP), pp. 1084–1101, 2019. [doi:10.1109/sp.2019.00050](https://doi.org/10.1109/sp.2019.00050). Gives practical sub-exponential attacks on every two-round Schnorr multi-signature scheme known in 2018 (BCJ, MWLD, CoSi, MuSig) and shows where their security proofs fail; it is the background to the binding factor that FROST adds to each signer’s nonce commitments, which this lab computes in a simplified form.
+- **Nonce reuse in multi-party Schnorr signing.** Jonas Nick, Tim Ruffing, Yannick Seurin, Pieter Wuille. MuSig-DN: Schnorr Multi-Signatures with Verifiably Deterministic Nonces. Proceedings of the 2020 ACM SIGSAC Conference on Computer and Communications Security (CCS), pp. 1717–1731, 2020. [doi:10.1145/3372297.3417236](https://doi.org/10.1145/3372297.3417236). Explains why the usual deterministic nonces are unsafe when several parties sign: an attacker can trick an honest signer into two partial signatures with the same nonce, which reveals that signer’s secret key. This is why the FROST panel spends each Round 1 nonce pair on one signing attempt only.
+- **Adaptive-corruption attack on threshold Schnorr.** Elizabeth Crites, Alistair Stewart. A Plausible Attack on the Adaptive Security of Threshold Schnorr Signatures. Advances in Cryptology — CRYPTO 2025, pp. 457–479, 2025. [doi:10.1007/978-3-032-01887-8_15](https://doi.org/10.1007/978-3-032-01887-8_15). An attack paper on adaptive corruption, where the attacker chooses which signers to corrupt after watching the protocol; read it with the lab’s adaptive-corruption section, which keeps such research claims apart from what the exhibits run.
+- **Survey of distributed key generation.** Renas Bacho, Alireza Kavousi. SoK: Dlog-based Distributed Key Generation. 2025 IEEE Symposium on Security and Privacy (SP), pp. 614–632, 2025. [doi:10.1109/sp61157.2025.00127](https://doi.org/10.1109/sp61157.2025.00127). Classifies discrete-log distributed key generation protocols by network assumption and cryptographic tools; it shows how a deployment replaces the trusted dealer that this lab’s FROST setup still uses.
 
 <!-- END GENERATED FURTHER READING -->
 
@@ -111,6 +118,19 @@ memo is a separate edition, not assumed to be the journal PDF. The
 [verification record](docs/doi-verification.json) preserves that distinction and
 the publisher metadata. This citation update does not complete the full
 literature/Accuracy rollout pass.
+
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [FROST Threshold](https://systemslibrarian.github.io/crypto-lab-frost-threshold/)
+- [Shamir Gate](https://systemslibrarian.github.io/crypto-lab-shamir-gate/)
+- [DKG Gate](https://systemslibrarian.github.io/crypto-lab-dkg-gate/)
+- [Reshare Circle](https://systemslibrarian.github.io/crypto-lab-reshare-circle/)
+- [MuSig Gate](https://systemslibrarian.github.io/crypto-lab-musig-gate/)
+- [GG20 Wallet](https://systemslibrarian.github.io/crypto-lab-gg20-wallet/)
+
+<!-- END GENERATED RELATED DEMOS -->
 
 ## Part of the Crypto-Lab Suite
 

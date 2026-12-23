@@ -8,6 +8,14 @@
     "note": "Original polynomial-sharing construction behind the Shamir exhibit."
   },
   {
+    "label": "The original FROST construction",
+    "citation": "Chelsea Komlo, Ian Goldberg. FROST: Flexible Round-Optimized Schnorr Threshold Signatures. Selected Areas in Cryptography — SAC 2020, LNCS 12804, pp. 34–65, 2021.",
+    "doi": "10.1007/978-3-030-81652-0_2",
+    "catalogId": "CL264",
+    "checkedUtc": "2026-12-22",
+    "note": "Komlo and Goldberg’s original construction explains threshold Schnorr signing and its round structure. This is the published SAC 2020 edition of the work cataloged as ePrint 2020/852. Use RFC 9591 for the standardized two-round protocol and this lab’s documented deviations."
+  },
+  {
     "label": "FROST signing protocol",
     "citation": "D. Connolly, C. Komlo, I. Goldberg, C. A. Wood. The Flexible Round-Optimized Schnorr Threshold (FROST) Protocol for Two-Round Schnorr Signatures. RFC 9591, RFC Editor, 2024.",
     "doi": "10.17487/RFC9591",
@@ -24,11 +32,35 @@
     "note": "Defines the Ed25519 signature format and verification used by the signing demonstration."
   },
   {
-    "label": "The original FROST construction",
-    "citation": "Chelsea Komlo, Ian Goldberg. FROST: Flexible Round-Optimized Schnorr Threshold Signatures. Selected Areas in Cryptography — SAC 2020, LNCS 12804, pp. 34–65, 2021.",
-    "doi": "10.1007/978-3-030-81652-0_2",
-    "catalogId": "CL264",
-    "checkedUtc": "2026-12-22",
-    "note": "Komlo and Goldberg’s original construction explains threshold Schnorr signing and its round structure. This is the published SAC 2020 edition of the work cataloged as ePrint 2020/852. Use RFC 9591 for the standardized two-round protocol and this lab’s documented deviations."
+    "label": "Attack on two-round Schnorr multi-signatures",
+    "citation": "Manu Drijvers, Kasra EdalatNejad, Bryan Ford, Eike Kiltz, Julian Loss, Gregory Neven, Igors Stepanovs. On the Security of Two-Round Multi-Signatures. 2019 IEEE Symposium on Security and Privacy (SP), pp. 1084–1101, 2019.",
+    "doi": "10.1109/sp.2019.00050",
+    "catalogId": "EP2018-0417",
+    "checkedUtc": "2026-12-23",
+    "note": "Gives practical sub-exponential attacks on every two-round Schnorr multi-signature scheme known in 2018 (BCJ, MWLD, CoSi, MuSig) and shows where their security proofs fail; it is the background to the binding factor that FROST adds to each signer’s nonce commitments, which this lab computes in a simplified form."
+  },
+  {
+    "label": "Nonce reuse in multi-party Schnorr signing",
+    "citation": "Jonas Nick, Tim Ruffing, Yannick Seurin, Pieter Wuille. MuSig-DN: Schnorr Multi-Signatures with Verifiably Deterministic Nonces. Proceedings of the 2020 ACM SIGSAC Conference on Computer and Communications Security (CCS), pp. 1717–1731, 2020.",
+    "doi": "10.1145/3372297.3417236",
+    "catalogId": "EP2020-1057",
+    "checkedUtc": "2026-12-23",
+    "note": "Explains why the usual deterministic nonces are unsafe when several parties sign: an attacker can trick an honest signer into two partial signatures with the same nonce, which reveals that signer’s secret key. This is why the FROST panel spends each Round 1 nonce pair on one signing attempt only."
+  },
+  {
+    "label": "Adaptive-corruption attack on threshold Schnorr",
+    "citation": "Elizabeth Crites, Alistair Stewart. A Plausible Attack on the Adaptive Security of Threshold Schnorr Signatures. Advances in Cryptology — CRYPTO 2025, pp. 457–479, 2025.",
+    "doi": "10.1007/978-3-032-01887-8_15",
+    "catalogId": "CL3644",
+    "checkedUtc": "2026-12-23",
+    "note": "An attack paper on adaptive corruption, where the attacker chooses which signers to corrupt after watching the protocol; read it with the lab’s adaptive-corruption section, which keeps such research claims apart from what the exhibits run."
+  },
+  {
+    "label": "Survey of distributed key generation",
+    "citation": "Renas Bacho, Alireza Kavousi. SoK: Dlog-based Distributed Key Generation. 2025 IEEE Symposium on Security and Privacy (SP), pp. 614–632, 2025.",
+    "doi": "10.1109/sp61157.2025.00127",
+    "catalogId": "CL3646",
+    "checkedUtc": "2026-12-23",
+    "note": "Classifies discrete-log distributed key generation protocols by network assumption and cryptographic tools; it shows how a deployment replaces the trusted dealer that this lab’s FROST setup still uses."
   }
 ]

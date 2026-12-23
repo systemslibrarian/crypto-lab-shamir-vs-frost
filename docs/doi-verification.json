@@ -77,6 +77,73 @@
       "editionNote": "The catalog stores ePrint 2020/852 without a DOI. The DOI identifies the 2021 Springer publication of the same titled Komlo–Goldberg work at SAC 2020; preprint and proceedings byte equivalence is not asserted.",
       "catalogRowAtCheck": 372,
       "catalogIdentityStatus": "Current catalog title and authors matched to the publisher SAC 2020 edition; the catalog records the 2020 ePrint without a DOI, not this published DOI."
+    },
+    {
+      "doi": "10.1109/sp.2019.00050",
+      "title": "On the Security of Two-Round Multi-Signatures",
+      "authors": [
+        "Manu Drijvers",
+        "Kasra EdalatNejad",
+        "Bryan Ford",
+        "Eike Kiltz",
+        "Julian Loss",
+        "Gregory Neven",
+        "Igors Stepanovs"
+      ],
+      "year": 2019,
+      "venue": "2019 IEEE Symposium on Security and Privacy (SP)",
+      "pages": "1084–1101",
+      "catalogId": "EP2018-0417",
+      "citation": "Manu Drijvers, Kasra EdalatNejad, Bryan Ford, Eike Kiltz, Julian Loss, Gregory Neven, Igors Stepanovs. On the Security of Two-Round Multi-Signatures. 2019 IEEE Symposium on Security and Privacy (SP), pp. 1084–1101, 2019.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/sp.2019.00050"
+    },
+    {
+      "doi": "10.1145/3372297.3417236",
+      "title": "MuSig-DN: Schnorr Multi-Signatures with Verifiably Deterministic Nonces",
+      "authors": [
+        "Jonas Nick",
+        "Tim Ruffing",
+        "Yannick Seurin",
+        "Pieter Wuille"
+      ],
+      "year": 2020,
+      "venue": "Proceedings of the 2020 ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+      "pages": "1717–1731",
+      "catalogId": "EP2020-1057",
+      "citation": "Jonas Nick, Tim Ruffing, Yannick Seurin, Pieter Wuille. MuSig-DN: Schnorr Multi-Signatures with Verifiably Deterministic Nonces. Proceedings of the 2020 ACM SIGSAC Conference on Computer and Communications Security (CCS), pp. 1717–1731, 2020.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1145/3372297.3417236"
+    },
+    {
+      "doi": "10.1007/978-3-032-01887-8_15",
+      "title": "A Plausible Attack on the Adaptive Security of Threshold Schnorr Signatures",
+      "authors": [
+        "Elizabeth Crites",
+        "Alistair Stewart"
+      ],
+      "year": 2025,
+      "venue": "Advances in Cryptology – CRYPTO 2025",
+      "pages": "457–479",
+      "catalogId": "CL3644",
+      "citation": "Elizabeth Crites, Alistair Stewart. A Plausible Attack on the Adaptive Security of Threshold Schnorr Signatures. Advances in Cryptology — CRYPTO 2025, pp. 457–479, 2025.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-032-01887-8_15"
+    },
+    {
+      "doi": "10.1109/sp61157.2025.00127",
+      "title": "SoK: Dlog-based Distributed Key Generation",
+      "authors": [
+        "Renas Bacho",
+        "Alireza Kavousi"
+      ],
+      "year": 2025,
+      "venue": "2025 IEEE Symposium on Security and Privacy (SP)",
+      "pages": "614–632",
+      "catalogId": "CL3646",
+      "citation": "Renas Bacho, Alireza Kavousi. SoK: Dlog-based Distributed Key Generation. 2025 IEEE Symposium on Security and Privacy (SP), pp. 614–632, 2025.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/sp61157.2025.00127"
     }
   ],
   "catalogSelection": {
@@ -114,6 +181,30 @@
         "catalogReviewStatusAtCheck": "Read",
         "identityStatus": "Current catalog title and authors matched to the publisher SAC 2020 edition; the catalog records the 2020 ePrint without a DOI, not this published DOI.",
         "selectionReason": "Original FROST research construction, using its publisher edition."
+      },
+      {
+        "doi": "10.1109/sp.2019.00050",
+        "catalogId": "EP2018-0417",
+        "identityStatus": "DOI, title and first author matched the Master Catalog row; the catalog dates the row 2018 from its ePrint (2018/417), OpenAlex dates the published S&P paper 2019.",
+        "selectionReason": "Attack and proof-failure analysis for two-round Schnorr multi-signatures, the background to FROST's binding factor that this lab simplifies."
+      },
+      {
+        "doi": "10.1145/3372297.3417236",
+        "catalogId": "EP2020-1057",
+        "identityStatus": "DOI, title, year and first author matched the Master Catalog row.",
+        "selectionReason": "Its abstract states the nonce-reuse key recovery against multi-party Schnorr signers, behind the lab's one-attempt-per-nonce-pair rule."
+      },
+      {
+        "doi": "10.1007/978-3-032-01887-8_15",
+        "catalogId": "CL3644",
+        "identityStatus": "DOI, title, year and first author matched the Master Catalog row. OpenAlex gives no abstract; the note keeps to the title and the lab's adaptive-corruption section.",
+        "selectionReason": "Attack paper on adaptive corruption of threshold Schnorr signers, the subject of the lab's adaptive-corruption section."
+      },
+      {
+        "doi": "10.1109/sp61157.2025.00127",
+        "catalogId": "CL3646",
+        "identityStatus": "DOI, title, year and first author matched the Master Catalog row.",
+        "selectionReason": "Survey of distributed key generation, which replaces the trusted dealer this lab's FROST setup documents as a deviation."
       }
     ]
   },
