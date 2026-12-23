@@ -28,6 +28,7 @@ app.appendChild(hero);
 // ── Section 1: Interactive head-to-head (learners interact BEFORE the table) ─
 const headToHead = document.createElement('section');
 headToHead.className = 'section';
+headToHead.id = 'exhibit-1';
 
 const h2Title = document.createElement('h2');
 h2Title.className = 'section-title';
@@ -115,15 +116,70 @@ frost.onStateChange(() => paintVerdict(vFrost, 'FROST', false));
 app.appendChild(headToHead);
 
 // ── Section 2: Comparison table (the summary, AFTER you have built intuition) ─
-app.appendChild(renderComparisonTable());
+const comparison = renderComparisonTable();
+comparison.id = 'exhibit-2';
+app.appendChild(comparison);
 
 // ── Section 3: Timeline ──────────────────────────────────────────────────────
-app.appendChild(renderTimeline());
+const timeline = renderTimeline();
+timeline.id = 'exhibit-3';
+app.appendChild(timeline);
 
 // ── Section 4: Risk scenarios ────────────────────────────────────────────────
-app.appendChild(renderRiskScenarios());
+const risks = renderRiskScenarios();
+risks.id = 'exhibit-4';
+app.appendChild(risks);
 
 // ── Section 5: Decision guide ────────────────────────────────────────────────
-app.appendChild(renderDecisionGuide());
+const decision = renderDecisionGuide();
+decision.id = 'exhibit-5';
+app.appendChild(decision);
 
+// The scope note on adaptive corruption closes <main>; it is not an exhibit.
 app.appendChild(renderAdaptiveResearch());
+
+// ── Exhibit strip ────────────────────────────────────────────────────────────
+// A jump menu under the hero: one link per exhibit, numbered 01 to 05 and
+// named by the exhibit's own heading. The numbers are aria-hidden, so each
+// link's accessible name is the title alone.
+const exhibits = [headToHead, comparison, timeline, risks, decision];
+const strip = document.createElement('nav');
+strip.className = 'exhibit-strip';
+strip.setAttribute('aria-label', 'Exhibits');
+const stripList = document.createElement('ol');
+stripList.setAttribute('role', 'list');
+exhibits.forEach((section, i) => {
+  const item = document.createElement('li');
+  const link = document.createElement('a');
+  link.className = 'exhibit-strip-item';
+  link.href = `#${section.id}`;
+  const num = document.createElement('span');
+  num.className = 'exhibit-strip-num';
+  num.setAttribute('aria-hidden', 'true');
+  num.textContent = String(i + 1).padStart(2, '0');
+  link.append(num, ` ${section.querySelector('h2')?.textContent ?? ''}`);
+  item.appendChild(link);
+  stripList.appendChild(item);
+});
+strip.appendChild(stripList);
+hero.after(strip);
+
+/**
+ * While the page scrolls, the link of the exhibit being read carries
+ * aria-current="true", which the strip underlines in the accent. Each exhibit
+ * has scroll-margin-top, so a jump lands just under the sticky top bar.
+ */
+function markCurrentExhibit(): void {
+  const links = Array.from(stripList.querySelectorAll<HTMLAnchorElement>('.exhibit-strip-item'));
+  let current = 0;
+  exhibits.forEach((section, i) => {
+    if (section.getBoundingClientRect().top <= 120) current = i;
+  });
+  links.forEach((link, i) => {
+    if (i === current) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  });
+}
+markCurrentExhibit();
+window.addEventListener('scroll', markCurrentExhibit, { passive: true });
+window.addEventListener('resize', markCurrentExhibit);
