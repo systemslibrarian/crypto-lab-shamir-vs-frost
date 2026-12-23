@@ -186,7 +186,7 @@
         "doi": "10.1109/sp.2019.00050",
         "catalogId": "EP2018-0417",
         "identityStatus": "DOI, title and first author matched the Master Catalog row; the catalog dates the row 2018 from its ePrint (2018/417), OpenAlex dates the published S&P paper 2019.",
-        "selectionReason": "Attack and proof-failure analysis for two-round Schnorr multi-signatures, the background to FROST's binding factor that this lab simplifies."
+        "selectionReason": "Its abstract describes sub-exponential attacks on, and flaws in the published proofs of, two-round Schnorr-based multi-signatures; read with the binding factor that this lab simplifies."
       },
       {
         "doi": "10.1145/3372297.3417236",
@@ -198,7 +198,7 @@
         "doi": "10.1007/978-3-032-01887-8_15",
         "catalogId": "CL3644",
         "identityStatus": "DOI, title, year and first author matched the Master Catalog row. OpenAlex gives no abstract; the note keeps to the title and the lab's adaptive-corruption section.",
-        "selectionReason": "Attack paper on adaptive corruption of threshold Schnorr signers, the subject of the lab's adaptive-corruption section."
+        "selectionReason": "Plausible attack (as the title says) on the adaptive security of threshold Schnorr signatures, the subject of the lab's adaptive-corruption section. Without an abstract, the note does not go beyond the title."
       },
       {
         "doi": "10.1109/sp61157.2025.00127",

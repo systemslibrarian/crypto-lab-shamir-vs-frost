@@ -37,7 +37,7 @@
     "doi": "10.1109/sp.2019.00050",
     "catalogId": "EP2018-0417",
     "checkedUtc": "2026-12-23",
-    "note": "Gives practical sub-exponential attacks on every two-round Schnorr multi-signature scheme known in 2018 (BCJ, MWLD, CoSi, MuSig) and shows where their security proofs fail; it is the background to the binding factor that FROST adds to each signer’s nonce commitments, which this lab computes in a simplified form."
+    "note": "Describes practical sub-exponential attacks on the two-round Schnorr-based multi-signature schemes known at the time (BCJ, MWLD, CoSi, MuSig) and points out flaws in their published security proofs; read it with the binding factor in this lab’s FROST Round 2, which the lab’s glossary says stops a class of forgery attacks."
   },
   {
     "label": "Nonce reuse in multi-party Schnorr signing",
@@ -48,12 +48,12 @@
     "note": "Explains why the usual deterministic nonces are unsafe when several parties sign: an attacker can trick an honest signer into two partial signatures with the same nonce, which reveals that signer’s secret key. This is why the FROST panel spends each Round 1 nonce pair on one signing attempt only."
   },
   {
-    "label": "Adaptive-corruption attack on threshold Schnorr",
+    "label": "Plausible adaptive-corruption attack on threshold Schnorr",
     "citation": "Elizabeth Crites, Alistair Stewart. A Plausible Attack on the Adaptive Security of Threshold Schnorr Signatures. Advances in Cryptology — CRYPTO 2025, pp. 457–479, 2025.",
     "doi": "10.1007/978-3-032-01887-8_15",
     "catalogId": "CL3644",
     "checkedUtc": "2026-12-23",
-    "note": "An attack paper on adaptive corruption, where the attacker chooses which signers to corrupt after watching the protocol; read it with the lab’s adaptive-corruption section, which keeps such research claims apart from what the exhibits run."
+    "note": "A plausible attack, as its title puts it, on the adaptive security of threshold Schnorr signatures, where the attacker chooses which signers to corrupt after watching the protocol; read it with the lab’s adaptive-corruption section, which keeps such research claims apart from what the exhibits run."
   },
   {
     "label": "Survey of distributed key generation",
@@ -61,6 +61,6 @@
     "doi": "10.1109/sp61157.2025.00127",
     "catalogId": "CL3646",
     "checkedUtc": "2026-12-23",
-    "note": "Classifies discrete-log distributed key generation protocols by network assumption and cryptographic tools; it shows how a deployment replaces the trusted dealer that this lab’s FROST setup still uses."
+    "note": "Surveys discrete-log distributed key generation protocols, which create a threshold key without a trusted party, and classifies them by network assumption and cryptographic tools; read it for the step that would replace the trusted dealer this lab’s FROST setup still uses."
   }
 ]
